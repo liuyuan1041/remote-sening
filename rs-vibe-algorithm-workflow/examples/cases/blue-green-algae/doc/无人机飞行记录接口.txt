@@ -1,0 +1,51 @@
+请求地址：http://192.168.11.186:6100/media/api/v1/files/search_files/for_semc?start_time=1758363146000&stop_time=1758605413382&camera_type=visable
+请求参数：
+start_time：可选，查询开始的时间戳，单位毫秒
+stop_time：可选，查询结束的时间戳，单位毫秒
+camera_type：可选，查询图像类型，visable可见光，ir红外
+
+查询结果示例：downloadUrl图像下载的地址，可以直接下载
+
+查询结果：
+{
+    "code": 0,
+    "message": "success",
+    "data": [
+        {
+            "drone": "1581F6Q8D247100G79XP",
+            "payload": "M3TD Camera",
+            "fingerprint": "",
+            "fileId": "e235cca6-53e3-45f4-bc2a-d89c31db3833",
+            "fileName": "DJI_20250923165607_0165_V.jpeg",
+            "filePath": "b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7",
+            "objectKey": "uav/b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_20250923165607_0165_V.jpeg",
+            "subFileType": "0",
+            "isOriginal": true,
+            "tinnyFingerprint": "",
+            "createTime": "2025-09-23T17:32:33.819",
+            "jobId": "b3a81211-8be6-478d-b606-a0c7f61413d7",
+            "jobName": "淀山湖上行航线",
+            "waylineName": "淀山湖上行航线",
+            "dockName": "青浦移动",
+            "downloadUrl": "http://192.168.11.186:6008/uavobjectsstore/uav/b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_20250923165607_0165_V.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250923%2Flocal%2Fs3%2Faws4_request&X-Amz-Date=20250923T125655Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=d89a6414ad31a7daf8f57e0ca36a03c5178fac532e2eb1d706c9d3507f4b92e1"
+        },
+        {
+            "drone": "1581F6Q8D247100G79XP",
+            "payload": "M3TD Camera",
+            "fingerprint": "",
+            "fileId": "9d401879-c224-4bf1-bb99-6d8efef524c9",
+            "fileName": "DJI_20250923165603_0164_V.jpeg",
+            "filePath": "b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7",
+            "objectKey": "uav/b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_20250923165603_0164_V.jpeg",
+            "subFileType": "0",
+            "isOriginal": true,
+            "tinnyFingerprint": "",
+            "createTime": "2025-09-23T17:15:19.709",
+            "jobId": "b3a81211-8be6-478d-b606-a0c7f61413d7",
+            "jobName": "淀山湖上行航线",
+            "waylineName": "淀山湖上行航线",
+            "dockName": "青浦移动",
+            "downloadUrl": "http://192.168.11.186:6008/uavobjectsstore/uav/b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_202509231646_011_b3a81211-8be6-478d-b606-a0c7f61413d7/DJI_20250923165603_0164_V.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=minioadmin%2F20250923%2Flocal%2Fs3%2Faws4_request&X-Amz-Date=20250923T125655Z&X-Amz-Expires=10800&X-Amz-SignedHeaders=host&X-Amz-Signature=964e5242f2c4e81da339de54256211435ea6e28a6a3705119ce248e49d4293db"
+        }
+    ]
+}

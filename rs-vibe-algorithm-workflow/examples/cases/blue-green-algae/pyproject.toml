@@ -1,0 +1,20 @@
+[project]
+name = "blue-green-algae"
+version = "0.1.0"
+description = "蓝绿藻预测系统 - 基于深度学习的蓝绿藻检测和预测平台"
+requires-python = "==3.10.*"
+dependencies = [
+    "sqlalchemy>=1.4.0,<3.0.0",
+    "pydantic>=1.8.0,<3.0.0",
+    "requests>=2.25.0",
+    "apscheduler>=3.8.0",
+    "pycryptodome>=3.15.0",
+    "pillow>=8.0.0",
+    "fastapi>=0.68.0",
+    "uvicorn>=0.15.0",
+    "numpy>=1.21.0",
+    "torch>=1.9.0",
+    "ultralytics>=8.0.0",
+    "psycopg2-binary>=2.9.0",
+    "python-dotenv>=0.19.0",
+]

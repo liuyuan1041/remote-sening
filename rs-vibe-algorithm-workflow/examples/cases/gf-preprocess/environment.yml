@@ -1,0 +1,35 @@
+name: gf-preprocess
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Python 版本
+  - python>=3.8,<3.12
+
+  # 核心科学计算库
+  - numpy
+  - scipy
+  - pandas
+  - numba
+
+  # 地理空间处理（必须用 conda 安装）
+  - gdal>=3.0
+  - rasterio
+
+  # 6S 大气校正模型（必须用 conda 安装，包含可执行文件）
+  - py6s
+
+  # 图像处理
+  - opencv
+
+  # 其他工具库
+  - psutil
+  - tqdm
+  - openpyxl  # pandas read_excel / SRF Excel 文件读取
+
+  # # pip 安装的包（conda-forge 可能没有或版本不合适）
+  # - pip
+  # - pip:
+  #   # 如果 conda 版本有问题，可以用 pip 安装
+  #   # - opencv-python  # 如果 conda 的 opencv 有问题
+  #   # - rasterio  # 如果 conda 版本有问题
